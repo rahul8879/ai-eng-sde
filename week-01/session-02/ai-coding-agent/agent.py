@@ -39,11 +39,9 @@ def run_agent(user_query):
             arguments = json.loads(item.arguments)
             print("Tool selected:", tool_name)
             print("Arguments:", arguments)
-
             # execute actual python functions
             result = TOOL_MAP[tool_name](**arguments)
             print("TOOL result", result)
-
             # step 4 : send tool result back to LLM/agent
             messages.append(
                 {

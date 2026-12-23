@@ -41,8 +41,6 @@ response = client.responses.create(
     model="gpt-4.1-mini",
     input="""hi how are you""",
     tools=tools
-
-
 )
 
 print(response.output)
